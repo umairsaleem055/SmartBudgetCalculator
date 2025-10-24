@@ -1,0 +1,174 @@
+*{
+    margin: 0;
+}
+
+body{
+    
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    max-height: max-content;
+    
+    background: linear-gradient(90deg,#a5d6a7, #e8f5e9);
+  
+
+}
+
+.background-wrapper {
+  position: absolute;
+  inset: 0; 
+  background-image: url("Untitled_design-removebg-preview.png");
+  background-repeat: no-repeat;
+  background-position: right 10px top 100px;
+  background-size: min(30%,1200px);
+  filter: brightness(0.9) contrast(1) saturate(2);
+  z-index: -1;
+  
+  
+}
+
+
+body h2{
+
+    font-size: clamp(25px, 2vw, 32px);
+    white-space: nowrap;
+    font-weight: bold; 
+}
+
+.start{
+    margin: 40px 30px;
+
+}
+.start h2{
+    margin-bottom: 10px;
+}
+
+.calculator-box{
+
+ 
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    margin-top: 20px;
+    padding: 10px 5px;
+    max-width: 500px;
+    width: min(90%,1200px);
+    flex-direction: column;
+    line-height: 2rem;
+    background-color: #0b9f1031;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 100px;
+    
+    
+}
+
+.budget-section{
+    
+    white-space: nowrap;
+
+    padding: 20px;
+}
+.budget-section label{
+    
+   
+    font-weight: bold;
+    
+}
+
+.expense-section{
+
+    margin-top: -40px;
+    line-height: 2rem;
+    padding: 20px;
+}
+.expense-item {
+  display: flex;
+  align-items: center;
+  
+}
+
+.expense-item label {
+   
+  width: min(30%,70px);
+  text-align: left;
+  margin-right: 30px;
+}
+
+.expense-input:focus {
+    
+    background-color:rgba(255, 255, 255, 0.458);
+}
+
+.expense-input {
+  
+  max-width: 125px;
+  width: min(80%,1200px);
+  height: 15px;
+  border: none;
+  padding: 1px;
+  outline: none;
+  background-color: #a5d6a75d;
+  border-bottom: 1px solid #00100f;
+  
+}
+
+.customblock{
+    border: none;
+    outline: none;
+    background-color: #ffffffc5;
+    width: 90px;
+    margin-right: 5px;
+
+}
+
+#add-expense, .remove-btn{
+
+    border: none;
+    border-radius: 5px;
+    margin-left: 10px;
+    color: black;
+    background-color: #67ad69;
+    box-shadow: 0 3px 1px rgba(0, 0, 0, 0.608);
+    animation: all 0.3s ease-in-out;
+}
+
+
+#add-expense:active, .remove-btn:active{
+
+    transform: translateY(3px);
+    box-shadow: 0 0 0;
+
+}
+
+.expense-input::placeholder{
+    color: rgb(75, 74, 74);
+}
+
+.line{
+    
+    border: 1px solid #011c1bbd;
+    
+}
+#remaining-amount{
+    color: rgb(4, 120, 4);
+    font-weight: bold;
+}
+#remaining-amount.negative {
+  color: red;
+  font-weight: bold;
+}
+
+footer {
+  margin-top: auto;
+  background: #011c1bbd;
+  color: white;
+  text-align: center;
+  font-size: 0.8rem;
+  padding: 5px;
+  
+}
+
+
+
+

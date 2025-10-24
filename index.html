@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Track your daily expenses and see how much of your budget remains.">
+    <title>Simple Budget Calcultor</title>
+    
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+  
+  <body>
+
+    <div class="background-wrapper"></div>
+
+    <div class="start">
+  <h2>Smart Budget Calculator</h2>
+  <p>Track your daily expenses and see how much of your budget remains.</p>
+  <!-- <button id="start-btn">Start Tracking</button> -->
+    </div>
+  
+  <div class="calculator-box" >
+  
+    <div class="budget-section">
+    <div class="expense-item">
+      <label>Total Budget:</label>
+      <input type="number" id="total-budget" class="expense-input budget-input" placeholder="Enter Total budget">
+    </div>
+      <div class="summary">
+        <p><strong>Spent:</strong> $<span id="spent-amount">0</span></p>
+        <p><strong>Remaining:</strong> $<span id="remaining-amount">0</span></p>
+      </div>
+      <hr class="line">
+    </div>
+    
+  <!-- Some fixed expenses -->
+   
+    <div class="expense-section">
+      <label><strong>Expenses</strong></label>
+
+      <div class="expense-item">
+        <label>Transport:</label>
+        <input type="number" class="expense-input" placeholder="Enter amount">
+      </div>
+
+      <div class="expense-item">
+        <label>Grocery:</label>
+        <input type="number" class="expense-input" placeholder="Enter amount">
+      </div>
+
+      <div class="expense-item">
+        <label>Shopping:</label>
+        <input type="number" class="expense-input" placeholder="Enter amount">
+      </div>
+
+      <div class="expense-item">
+        <label>Rent:</label>
+        <input type="number" class="expense-input" placeholder="Enter amount">
+      </div>
+
+      <!-- Custom Expense -->
+      
+      <input type="text" id="custom-name" class="customblock"  placeholder="Expense name">
+      <input type="number" id="custom-amount" class="expense-input" placeholder="Enter amount">
+      <button id="add-expense">Add Expense</button>
+    </div>
+  </div>
+
+
+    <footer>
+  <p>Created by Umair Saleem | HTML, CSS, JavaScript</p>
+</footer>
+    <script src="script.js"></script>
+</body>
+</html>
